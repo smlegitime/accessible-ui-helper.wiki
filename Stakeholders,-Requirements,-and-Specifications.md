@@ -20,8 +20,8 @@ As a web developer, I want a tool that takes in a URL
 * A “render accessible” feature that displays the mock of the “fixed” page with accessibility features included
 * The mock is returned with basic HTML, CSS, and Vanilla JavaScript
 * A default rendering (baseline fix) and a custom rendering, where the rendered page can be 
-* * Saved 
-* * Shared/Exported
+  * Saved 
+  * Shared/Exported
 so that my web page can be accessible to as many people as possible.
 
 # Initial Specifications (Main Commands)
