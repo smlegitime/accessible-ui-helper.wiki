@@ -1,4 +1,17 @@
+# Stakeholders
+* Application users (Web, Mobile)
+* Developers
+* General users for “in-situ”/situational accessibility (for example: reducing the number of taps required on a smartphone screen for a navigation app that a user may take on a road trip)
+* Disabled users
+ * Visually impaired
+ * Colorblind
+ * Flash sensitive
+ * People unable to use a mouse
+ * Deaf people
+
+
 # Requirements
+### User Story
 As a web developer, I want a tool that takes in a URL
 * Calls that page and displays it
 * Retrieves the HTML elements of the rendered page 
@@ -49,5 +62,3 @@ Given a web page as input – specifically, the HTML markup for that page – ou
 * The scan reports will be shared as:
   * Github issues
 **Question: Shouldn’t the user experience be iterative? (i.e. Where the user can build on scanning and rendering until they are satisfied with the page and can export).**
-
-***
