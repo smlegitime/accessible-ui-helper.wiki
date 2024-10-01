@@ -15,17 +15,17 @@ so that my web page can be accessible to as many people as possible.
 Through Accessible UI Helper, we aim to assist web developers in improving the quality of their pages by providing increased visual, motor, and hearing accessibility for their users.
 Given a web page as input – specifically, the HTML markup for that page – our solution will have four main components (commands):
 1. Scan
-> The tool will evaluate the markup of the HTML page for adherence to the W3C guidelines through the following categories:
-> > Keyboard compatibility
-> > Availability/quality of video captions
-> > Contrast
-> > Clear layout and design
-> > Text-to-speech
-> > Large links, buttons, and controls
-> > Customizable Text
-> > Speech recognition
-> > Understandable Content
-> > Notifications and feedback
+* The tool will evaluate the markup of the HTML page for adherence to the W3C guidelines through the following categories:
+* * Keyboard compatibility
+* * Availability/quality of video captions
+* * Contrast
+* * Clear layout and design
+* * Text-to-speech
+* * Large links, buttons, and controls
+* * Customizable Text
+* * Speech recognition
+* * Understandable Content
+* * Notifications and feedback
 > The scan will flag issues in the webpage based on their lack of compliance with the (entire set, or subset) of categories above. Format of the scan results will be:
 > > A list, OR
 > > The web page, with bounding boxes around the areas of interest
