@@ -23,3 +23,6 @@ MVC - Model, View, Controller
 
 **Note**: As the application features increase, we envision a _layered architecture_ for some services in the controller where users can specify what accessibility features they would like to integrate with their page which would ideally build on top of one another. 
 
+# High Level Design
+![accessible_ui_high_level_design](https://github.com/user-attachments/assets/7ccf7d8f-ad57-4bd7-97a2-36c073556b91)
+
