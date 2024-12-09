@@ -16,7 +16,7 @@ As a web developer, I want a tool that takes my project files for a frontend app
 * Renders and displays the pages
 * Retrieves the HTML elements of the rendered page 
 * Runs an accessibility evaluation on the page to check for the presence of WCAG rules compliance
-* 
+   * I can specify which guidelines to run the scan against
 * A “render accessible” feature that displays the mock of the “fixed” page with accessibility features included
 * The mock is returned with the fixed code (e.g. basic HTML, CSS, Vanilla JavaScript)
 * Fixed code files/rendered pages can be saved and exported
