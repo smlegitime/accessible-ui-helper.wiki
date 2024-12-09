@@ -53,6 +53,6 @@ Given a web page as input – specifically, the HTML markup for that page – ou
   * PDF
 * The rendered fix will be saved as:
   * An HTML, CSS and JavaScript project folder
-*_ The scan reports will be shared as:_
-  _* Github issues_
+* The scan reports will be shared as:
+  * Github issues
 
