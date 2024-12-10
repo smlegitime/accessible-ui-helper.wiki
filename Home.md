@@ -4,4 +4,6 @@ We propose the Accessible UI Helper. This interface will enable developers (user
 
 Here, we will document the design details and project milestones.
 
+Hosted application (running until Dec 21, 2024): https://accui.cs.brown.edu
+
 Here are our [final presentation slides](https://docs.google.com/presentation/d/1EGwA39CTJgqEMfV2sCdvpBJMJhbuqN1kqKmndQqI1z8/edit?usp=sharing)
