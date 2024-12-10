@@ -26,3 +26,9 @@ MVC - Model, View, Controller
 # High Level Design
 ![accessible_ui_high_level_design](https://github.com/user-attachments/assets/7ccf7d8f-ad57-4bd7-97a2-36c073556b91)
 
+# Front-End Flow
+![front-end-flow](https://github.com/user-attachments/assets/76e2c2ec-c394-4f07-a6f8-6aa18782b2d4)
+
+# Back-End Flow Diagram
+![backend-flow](https://github.com/user-attachments/assets/36127731-691c-47f8-be38-530f57a443e7)
+
