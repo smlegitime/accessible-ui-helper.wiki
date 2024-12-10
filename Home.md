@@ -4,4 +4,4 @@ We propose the Accessible UI Helper. This interface will enable developers (user
 
 Here, we will document the design details and project milestones.
 
-Find our Presentation slides [HERE](https://docs.google.com/presentation/d/1EGwA39CTJgqEMfV2sCdvpBJMJhbuqN1kqKmndQqI1z8/edit?usp=sharing)
+Here are our [final presentation slides](https://docs.google.com/presentation/d/1EGwA39CTJgqEMfV2sCdvpBJMJhbuqN1kqKmndQqI1z8/edit?usp=sharing)
