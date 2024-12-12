@@ -5,4 +5,4 @@
 
 # Short-term
 * Edit code highlights to capture only code that triggered the violation, not other formatting changes returned by the LLM
-* (FIXED) Look into ERR_CONNECTION_REFUSED returned by the nginx server in the _accui_ hosted virtual machine in the CS department.
+* Look into ERR_CONNECTION_REFUSED returned by the nginx server in the _accui_ hosted virtual machine in the CS department.
